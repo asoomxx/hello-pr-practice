@@ -4,7 +4,7 @@ A tiny repo for practicing the GitHub pull request workflow.
 
 ## What is this?
 
-This repo exsits so you can practice opening, reviewing, and merging pull requests.
+This repo exists so you can practice opening, reviewing, and merging pull requests.
 
 ## Usage
 
